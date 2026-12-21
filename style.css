@@ -6,3 +6,29 @@
 @media(min-width:721px){.phone{display:none}}@media(max-width:720px){h2{text-wrap:wrap}}
 
 .compare>figcaption{grid-column:1/-1;margin-top:0}details ol{padding-left:1.6em}details li+li{margin-top:10px}
+html:not(:lang(ja)) .meter{grid-template-columns:minmax(0,1.45fr) 1fr 1.7em}
+.path,.sample,.branch b{background:#e9f2ed;border-radius:10px;color:#184c4a}
+.path{padding:12px;padding-inline-start:2.5em;font-size:15px;line-height:1.65}
+.path li:nth-child(2){font-weight:bold;color:#884410}
+.sample{padding:14px}.sample b{color:#a14e1b}
+.branch{text-align:center;font-size:15px;line-height:1.5}
+.branch b{display:block;padding:12px}
+.branch>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-block:18px;position:relative}
+.branch>div:before,.branch>div:after{position:absolute;content:"";inset-inline:25%;height:18px;background:linear-gradient(#c69a43,#c69a43) center/100% 2px no-repeat;border-inline:2px solid #c69a43}
+.branch>div:before{bottom:100%}.branch>div:after{top:100%}
+html:not(:lang(ja)) .weekrow,html:not(:lang(ja)) .readout,html:not(:lang(ja)) .label{flex-wrap:wrap;line-height:1.5}
+html:not(:lang(ja)) .equation{align-items:end}
+[dir=rtl] body,[dir=rtl] body *{letter-spacing:normal}
+[dir=rtl] main nav a+a{border-left:none;border-right:1px solid #c7d2c8}
+[dir=rtl] aside{border-left:0;border-right:4px solid #d39a3e;border-radius:12px 0 0 12px}
+[dir=rtl] .screens span{transform:scaleX(-1)}
+[dir=rtl] .bar strong{direction:ltr;border-radius:7px 0 0 7px}
+[dir=rtl] .bar span{border-radius:0 7px 7px 0}
+[dir=rtl] main details ol{padding:0 1.6em 0 0}
+@media(max-width:720px){
+html:not(:lang(ja)) .cover img{position:static;width:46%;margin:15px auto 0}
+html:not(:lang(ja)) .cover{text-align:center}
+html:not(:lang(ja)) .days span{font-size:12px}
+html:not(:lang(ja)) .equation{padding-inline:4px}
+html:not(:lang(ja)) .scale div{font-size:13px;padding-inline:6px}
+}

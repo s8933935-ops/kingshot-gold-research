@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="zh-Hans" dir="ltr"><head><meta charset="utf-8"><script>window.ksLang="zh"</script><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100份真金粉尘能研究到哪一步？ | Kingshot · 真金研究模拟器</title>
+<link rel="stylesheet" href="../style.css"><style>.ksBar{background:#102f39;color:#fff;display:flex;align-items:center;justify-content:center;padding:8px 12px;gap:10px;line-height:1.35;font:600 14px system-ui;direction:ltr}
+.ksBar select#ksLanguage{background:#f9f6ec;color:#10333d;width:auto;max-width:65vw;min-height:34px;font-size:15px;border:1px solid #e7bb6e;border-radius:9px;padding:4px 14px;margin:0}
+html:not([lang=ja]) body{overflow-wrap:anywhere}
+html:not([lang=ja]) :is(button,label,.treeButtons a,summary){white-space:normal;height:auto;line-height:1.35}
+html:not([lang=ja]) .nodeText{font-size:12px;line-height:1.12;max-width:100%;text-align:center;white-space:normal;overflow:visible}
+html:not([lang=ja]) #treeMap .node{height:110px}
+html:not([lang=ja]) .node .badge{width:42px;height:42px;flex-shrink:0}
+html:not([lang=ja]) .treeTitle{flex-wrap:wrap}
+html:not([lang=ja]) .treeTitle label,html:not([lang=ja]) .pathRow label{flex-wrap:wrap;max-width:110px}
+html:not([lang=ja]) #treeUI .treeButtons>*{height:auto;min-height:44px;line-height:1.25}
+html:not([lang=ja]) .treeJump button{width:auto;max-width:32%}
+html:not([lang=ja]) main :is(input,select,button){min-width:0}
+html:not([lang=ja]) .legend{font-size:11px;gap:4px;flex-wrap:wrap}
+html[dir=rtl] :is(input[type=number],.nodeLv,.treePair strong){direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] :is(.treeJump select,.pathRow,.treePanel,td,th){text-align:start}
+html[dir=rtl] #treeMap{direction:ltr}
+html[dir=rtl] #treeMap .nodeText{direction:rtl}
+@media(max-width:600px){html:not([lang=ja]) .nodeText{font-size:11px}html:not([lang=ja]) .pathRow label{max-width:74px}}
+.ksBar{position:sticky;top:0;z-index:100;background:#102f39f7;box-shadow:0 1px 4px #1234}
+html{scroll-padding-top:55px}
+html:not([lang=ja]) .nodeText{letter-spacing:normal}
+html:not([lang=ja]) #treeMap .node .badge{flex:none}
+html:not([lang=ja]) .treeCount{line-height:1.6}
+html:not([lang=ja]) .treeTitle label{max-width:none}
+html:not([lang=ja]) .treeTabs button{flex:1}
+html:not([lang=ja]) .treeJump button{padding-inline:10px}
+html:not([lang=ja]) #treeAdd{padding:9px}
+</style></head><body><div class="ksBar"><label for="ksLanguage">🌐 Language</label><select id="ksLanguage"><option value="ja" data-path="../index.html">日本語</option><option value="en" data-path="../en/index.html">English</option><option value="zh" data-path="../zh/index.html">简体中文</option><option value="ko" data-path="../ko/index.html">한국어</option><option value="tr" data-path="../tr/index.html">Türkçe</option><option value="ar" data-path="../ar/index.html">العربية</option></select></div><script>const ksPicker=document.querySelector('#ksLanguage');
+ksPicker.value=window.ksLang;
+ksPicker.onchange=()=>{
+ const dest=new URL(ksPicker.selectedOptions[0].dataset.path,location.href);
+ dest.hash=location.hash;
+ if(window.ksSnapshot)try{
+  sessionStorage.setItem('ks-transfer-v1',JSON.stringify({url:dest.pathname,state:ksSnapshot()}))
+ }catch{}
+ location.assign(dest);
+};
+</script>
+<header><div class="wrap mast"><b>♜　KINGSHOT</b><span>真金研究笔记 · 使用指南</span></div>
+<div class="wrap cover"><div><div class="eyebrow">真金研究模拟器</div>
+<h1><span>100</span>份真金粉尘能研究到哪一步？</h1>
+<p>开始高级研究前，先看看手头的材料够不够。</p>
+<a class="cta" href="simulator.html#planner" target="_blank" rel="noopener">打开研究树</a></div>
+<img src="../assets/treasure.svg" alt="" width="420" height="340"></div></header>
+<main class="wrap">
+<div class="intro"><p>以前做的真金计算器放哪儿了？</p>
+<p>有成员问起，我自己也找了好一阵（笑）。正好新增了高级研究，我就把计算器重做了一遍。现在<b>点一下目标研究，就能看到沿途所需的材料</b>。</p>
+<p>我通常在花材料前打开它。比如手头有100份真金粉尘，是继续升真金宝箱，还是先解锁真金情报？</p></div>
+<nav aria-label="选择主题"><a href="#order"><em>01</em>先研究哪项？</a><a href="#goal"><em>02</em>还差多少？</a><a href="#week"><em>03</em>本周淬炼次数</a></nav>
+<section id="order"><div class="eyebrow">安排研究顺序</div>
+<h2>同样是100份，先拿到的加成却不同</h2>
+<p>假设所有高级研究都从0级开始，这里只比较真金粉尘。先将真金宝箱升到3级要花54份。看看<b>剩下的46份怎么用</b>。</p>
+<figure class="panel compare">
+<div class="label">真金粉尘消耗 <span>前两步</span></div>
+<div class="option"><h3><i>A</i> 第二步解锁真金情报</h3>
+<ol class="path"><li>真金宝箱 · 等级 3</li><li>真金情报 · 等级 1</li><li>真金宝箱 · 等级 5</li></ol>
+<div class="bar"><span>54</span><strong>＋72</strong></div>
+<div class="readout">累计 126 <b id="gapA" class="low">缺26份</b></div></div>
+<div class="option"><h3><i>B</i> 第二步继续升真金宝箱</h3>
+<ol class="path"><li>真金宝箱 · 等级 3</li><li>真金宝箱 · 等级 5</li><li>真金情报 · 等级 1</li></ol>
+<div class="bar"><span>54</span><strong>＋46</strong></div>
+<div class="readout">累计 100 <b id="gapB">刚刚好</b></div></div>
+<div class="try"><label for="owned">调整持有量试试<output id="qty">100</output></label><input id="owned" type="range" min="0" max="180" value="100" step="1"><div class="ends"><span>0</span><button id="reset">重置为100</button><span>180</span></div>
+<div id="both" aria-live="polite">完成全部三步还差72份。</div></div>
+<figcaption>列表显示全部三步，条形图只统计前两步。滑块与计算器互相独立。要重现实例，请在计算器中把真金粉尘持有量设为100。</figcaption></figure>
+<p>方案A还要72份，因为解锁真金情报前还要升训练速度和训练容量。真金宝箱升4级和5级各花23份，手头100份按方案B正好能升到5级。</p>
+<aside><b>两种方案完成后都要172份。</b><br>顺序决定了你在攒下一批材料期间能先享受哪项加成。</aside>
+<p><b>只想尽快解锁真金情报？</b>把真金宝箱升到1级就停，直接去研究真金情报。100份还能剩10份。</p><details><summary>在模拟器中试试A和B</summary>
+<ol>
+<li>在按顺序添加研究的区域选择高级研究，起始等级全部保持为0。依次添加真金宝箱3级、真金情报1级、真金宝箱5级。</li>
+<li>开启自动计入前置研究，在计划总计下方将<b>真金粉尘持有量设为100</b>。</li>
+<li>查看计划<b>第二项</b>，方案A累计126份，差26份。点第二项的↓与第三项交换，方案B第二项累计100份，缺口为0。</li>
+</ol>
+<p>三项合计都是172份，差72份。真金宝箱的1至3级只计算一次。</p></details>
+</section>
+<section id="goal"><div class="eyebrow">查看目标缺口</div>
+<h2>真金情报本身要18份，算上前置研究要90份</h2>
+<p>在研究树中试试这条捷径。研究树根据输入的当前等级估算到达目标的费用，不受计划顺序影响。<b>点高级研究第三行的真金情报</b>，将目标设为1级。</p>
+<div class="two"><figure><div class="branch"><b>真金宝箱</b><div><b>训练速度</b><b>训练容量</b></div><b>真金情报</b></div><figcaption>沿金色连线查看前置研究。</figcaption></figure>
+<div class="panel sum"><h3>真金粉尘明细</h3>
+<div class="meter"><span>真金宝箱</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="meter"><span>训练速度</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter"><span>训练容量</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter final"><span>真金情报</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="total">四项都升至1级 <b>90</b></div><small>战争学院须达到真金5级或以上。无需淬炼真金。</small></div></div>
+<h3 class="sub">真金宝箱已经1级了呢？</h3>
+<p>在明细里把真金宝箱的当前等级设为1，展开持有量与普通资源缺口，输入50份真金粉尘。如果上例已填100，请改为50。</p>
+<div class="screens"><figure><figcaption>输入持有量</figcaption><div class="sample">真金粉尘<br><b>50</b><br>淬炼真金 0</div></figure><span>→</span><figure><figcaption>查看缺口</figcaption><div class="sample">真金粉尘<br><b>需要 72 · 还差 22</b><br>淬炼真金 0</div></figure></div>
+<div class="equation"><div>合计<b>90</b></div>−<div>已投入<b>18</b></div>−<div>持有<b>50</b></div>＝<div>还差<b>22</b></div></div>
+<p>轻点即可估算。要同时推进多个目标，请选<b>加入计划，再查看总计</b>。开启自动计入前置研究后，重复的研究只算一次。</p>
+<a href="simulator.html#planner" target="_blank" rel="noopener" class="cta dark">试算自己的研究 ↗</a>
+<details><summary>从基础研究开始？</summary><p>选择基础研究，然后切换步兵、骑兵或弓兵。如果已经升了很多项，先在列表里输入当前等级，即可查看剩余费用。</p><p>模拟器支持30项基础研究和92项高级研究。可在同一浏览器内保存和恢复一份研究计划。</p></details>
+</section>
+<section id="week"><div class="eyebrow">安排淬炼进度</div>
+<h2>本周要用多少真金？</h2>
+<div class="duo"><div><b>真金粉尘</b>上例缺的22份就是它。可在研究的持有量栏查看。</div><div><b>淬炼真金</b>通过超级淬炼获得。可合计建筑和研究的需求。</div></div>
+<p>接下来看淬炼真金。市政厅从真金5级升至6级，仅这栋建筑就需要60份。如果周初库存为零，我会比较这两种方案。</p>
+<figure class="panel pace"><h3>目标为60份淬炼真金</h3>
+<div class="weekrow"><b>每周20次</b><span>周一14次，周二至周日每天1次</span></div>
+<div class="scale"><div style="width:61.111%">330份真金</div></div><div class="readout">平均每周29份 <b>约3周</b></div>
+<div class="weekrow"><b>每周26次</b><span>周一20次，周二至周日每天1次</span></div>
+<div class="scale"><div style="width:100%">540份真金</div></div><div class="readout">平均每周41.9份 <b>约2周</b></div>
+<figcaption>条形长度表示每周消耗的真金。所需数量除以周平均产量，再向上取整，即为预计周数。每次实际产量会有变化。</figcaption></figure>
+<p>每周26次要多花210份真金。如果想为其他建筑留一些，先看看每周20次是否够用。</p>
+<figure class="calendar"><h3>同样20次，分开可省60份</h3>
+<div class="days"><span>一<b>14</b></span><span>二<b>1</b></span><span>三<b>1</b></span><span>四<b>1</b></span><span>五<b>1</b></span><span>六<b>1</b></span><span>日<b>1</b></span></div>
+<p>周一一次做完要390份真金。利用每天首次半价，7次×10份＋13次×20份，共<b>330份</b>。</p>
+<figcaption>每周从日本时间周一上午9点开始。请在游戏中确认刷新时间和首次半价提示。</figcaption></figure>
+<p>在计算器的每周消耗中选择20次或26次，在建筑合计中把市政厅当前等级设为5，目标设为6。只比较市政厅时，请确认研究计划和其他建筑的额外费用为零。</p><p>估算周数时，请输入周初库存。如果填的是周中余额，请看还差多少。直接升级建筑用的真金要另外预留。</p>
+</section>
+<div class="outro"><h2>花材料前先算一次</h2><p>选一项感兴趣的研究，看看手头材料够不够。这次我也得收藏这个页面了（笑）。</p><a class="cta" href="simulator.html" target="_blank" rel="noopener">打开真金研究模拟器 ↗</a></div>
+<footer><p>Kingshot 非官方指南 · 2026年12月21日核对</p>
+<p>王国依次开放真金8级、真金高级研究、真金10级。具体时间取决于王国进度。部分研究按效果简称。</p>
+<p>不同攻略对50个升级阶段的真金粉尘消耗，以及3条基础研究路线的前置等级有不同记载。请核对计算器注释和游戏内显示。本文使用简化示意图。</p>
+<details><summary>参考资料与计算依据</summary>
+<p>官方帮助 <a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9451-when-are-truegold-advanced-research-and-truegold-lv-10-unlocked/?f=daily-login-bonus&amp;l=ru&amp;s=beginners-guide">解锁顺序</a> ／ <a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9450-what-resources-are-required-for-truegold-advanced-research/?f=automation-and-op&amp;l=pt&amp;p=ios&amp;s=beginners-guide">研究材料</a></p>
+<p>KingShot Toolkit　<a href="https://ks-toolkit.com/data/research/advanced-truegold-chests-of-gold/">真金宝箱</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-weaponry/">训练速度</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-barracks/">训练容量</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-intel/">真金情报</a></p>
+<p>KSInfo　<a href="https://ksinfo.net/tempered-truegold/odds">淬炼价格与概率</a> ／ <a href="https://ksinfo.net/tempered-truegold/costs">建筑需求</a></p></details></footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const guideText=["真金粉尘消耗", "前两步", "第二步解锁真金情报", "第二步继续升真金宝箱", "累计", "调整持有量试试", "重置为100", "刚刚好", "剩#份", "缺#份", "完成全部三步还差#份。", "两种顺序都能完成全部研究。"];
+function render(){
+ const n=Number($('owned').value); if(guideText){
+   $('qty').textContent=n;
+   for(const [id,goal] of [['gapA',126],['gapB',100]]){
+     $(id).textContent=guideText[n===goal?7:n>goal?8:9].replace('#',Math.abs(n-goal));
+     $(id).classList.toggle('low',n<goal);
+   }
+   $('both').textContent=n<172?guideText[10].replace('#',172-n):guideText[11];
+   return;
+ }
+ $('qty').textContent=n+'個';
+ for(const [id,goal] of [['gapA',126],['gapB',100]]){
+ let delta=n-goal;$(id).textContent=delta===0?'ぴったり':delta>0?'残り '+delta+'個':-delta+'個不足';
+ $(id).classList.toggle('low',delta<0)}
+ $('both').textContent=n<172?'3ステップすべて進めるには、あと'+(172-n)+'個。':'どちらの順番でも、最後まで進める量があります。';
+}
+$('owned').oninput=render;$('reset').onclick=()=>{$('owned').value=100;render()};render()
+</script><script>
+ window.ksSnapshot=()=>({dust:document.getElementById('owned').value});
+ try{
+ const memo=JSON.parse(sessionStorage.getItem('ks-transfer-v1'));
+ if(memo?.url===location.pathname&&memo.state.dust!=null){
+ sessionStorage.removeItem('ks-transfer-v1');
+ const slider=document.getElementById('owned');slider.value=memo.state.dust;slider.dispatchEvent(new Event('input'));
+ }
+ }catch{}
+ </script>
+</body></html>

@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html><html lang="ja" dir="ltr"><meta charset="utf-8"><script>window.ksLang="ja"</script><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>精製黄金はあと何個？ 基礎・上級研究｜キングショット 黄金計算機</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f2ed;color:#152e44;font:16px/1.75 system-ui,sans-serif}main{width:min(100%,760px);margin:auto;padding:14px}header,section{padding:clamp(16px,4vw,32px);border-radius:18px;margin:0 0 14px;background:white}header,.result{background:#102e43;color:white}header small,big{color:#ffda88;font-weight:bold;letter-spacing:.07em}h1{font-size:clamp(24px,5vw,36px);line-height:1.4;margin:10px 0}h2{font-size:21px;margin:0 0 12px}p{margin:10px 0}a{color:#145f78}header a{color:#ffda88;margin-right:14px}input,select,button{font:inherit;min-width:0;width:100%;padding:7px 2px;background:#fafbf9;text-align:center;border:1px solid #b7c6cb;border-radius:8px;color:inherit}button{cursor:pointer;background:#ffdfa0;border-color:#d7aa59;font-weight:bold}button:hover{background:#ffc259}input:invalid{outline:2px solid #a43d27}input[type=number]{appearance:textfield}input::-webkit-inner-spin-button{appearance:none}.grid,.days,.pair,.row{display:grid;gap:6px;text-align:center;grid-template-columns:repeat(4,1fr)}.days{grid-template-columns:repeat(7,1fr);gap:3px;margin:12px 0}.pair{grid-template-columns:1fr 1fr}.row{grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:center;margin:6px 0}.row span:first-child{text-align:left}small,.note,.row,.pair label{font-size:14px}select{font-size:16px}.result{padding:14px;border-radius:12px;margin-top:14px}.result strong{font-size:25px;color:#ffdc89;display:block}.result p{border-top:1px solid #496172;padding-top:10px;margin-bottom:0}summary{cursor:pointer;font-weight:700;color:#14665e}details{margin:14px 0}table{width:100%;border-collapse:collapse;text-align:center}td,th{padding:6px 1px;border-bottom:1px solid #ddd;font-size:14px}th{background:#eef4f3}footer{font-size:14px;padding:0 8px 22px} @media print{body{background:white}*{color:black!important}button,nav{display:none}section,.result{break-inside:avoid}}
@@ -59,7 +59,44 @@ main{width:min(100%,1050px)}#treeUI{margin-bottom:30px;padding-bottom:20px;borde
 #effectTip{position:fixed;z-index:10000;pointer-events:none;width:max-content;max-width:min(288px,calc(100vw - 24px));box-sizing:border-box;background:#0d2434;color:white;border:1px solid #e3b965;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;line-height:1.5;box-shadow:0 5px 18px #04172455}
 #effectTip strong{color:#ffda88;display:block;margin-bottom:3px}
 #treeMap .node:focus-visible{outline:2px solid #fff2a8;outline-offset:-2px}
-</style><main>
+</style><style>.ksBar{background:#102f39;color:#fff;display:flex;align-items:center;justify-content:center;padding:8px 12px;gap:10px;line-height:1.35;font:600 14px system-ui;direction:ltr}
+.ksBar select#ksLanguage{background:#f9f6ec;color:#10333d;width:auto;max-width:65vw;min-height:34px;font-size:15px;border:1px solid #e7bb6e;border-radius:9px;padding:4px 14px;margin:0}
+html:not([lang=ja]) body{overflow-wrap:anywhere}
+html:not([lang=ja]) :is(button,label,.treeButtons a,summary){white-space:normal;height:auto;line-height:1.35}
+html:not([lang=ja]) .nodeText{font-size:12px;line-height:1.12;max-width:100%;text-align:center;white-space:normal;overflow:visible}
+html:not([lang=ja]) #treeMap .node{height:110px}
+html:not([lang=ja]) .node .badge{width:42px;height:42px;flex-shrink:0}
+html:not([lang=ja]) .treeTitle{flex-wrap:wrap}
+html:not([lang=ja]) .treeTitle label,html:not([lang=ja]) .pathRow label{flex-wrap:wrap;max-width:110px}
+html:not([lang=ja]) #treeUI .treeButtons>*{height:auto;min-height:44px;line-height:1.25}
+html:not([lang=ja]) .treeJump button{width:auto;max-width:32%}
+html:not([lang=ja]) main :is(input,select,button){min-width:0}
+html:not([lang=ja]) .legend{font-size:11px;gap:4px;flex-wrap:wrap}
+html[dir=rtl] :is(input[type=number],.nodeLv,.treePair strong){direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] :is(.treeJump select,.pathRow,.treePanel,td,th){text-align:start}
+html[dir=rtl] #treeMap{direction:ltr}
+html[dir=rtl] #treeMap .nodeText{direction:rtl}
+@media(max-width:600px){html:not([lang=ja]) .nodeText{font-size:11px}html:not([lang=ja]) .pathRow label{max-width:74px}}
+.ksBar{position:sticky;top:0;z-index:100;background:#102f39f7;box-shadow:0 1px 4px #1234}
+html{scroll-padding-top:55px}
+html:not([lang=ja]) .nodeText{letter-spacing:normal}
+html:not([lang=ja]) #treeMap .node .badge{flex:none}
+html:not([lang=ja]) .treeCount{line-height:1.6}
+html:not([lang=ja]) .treeTitle label{max-width:none}
+html:not([lang=ja]) .treeTabs button{flex:1}
+html:not([lang=ja]) .treeJump button{padding-inline:10px}
+html:not([lang=ja]) #treeAdd{padding:9px}
+</style><body><div class="ksBar"><label for="ksLanguage">🌐 Language</label><select id="ksLanguage"><option value="ja" data-path="simulator.html">日本語</option><option value="en" data-path="en/simulator.html">English</option><option value="zh" data-path="zh/simulator.html">简体中文</option><option value="ko" data-path="ko/simulator.html">한국어</option><option value="tr" data-path="tr/simulator.html">Türkçe</option><option value="ar" data-path="ar/simulator.html">العربية</option></select></div><script>const ksPicker=document.querySelector('#ksLanguage');
+ksPicker.value=window.ksLang;
+ksPicker.onchange=()=>{
+ const dest=new URL(ksPicker.selectedOptions[0].dataset.path,location.href);
+ dest.hash=location.hash;
+ if(window.ksSnapshot)try{
+  sessionStorage.setItem('ks-transfer-v1',JSON.stringify({url:dest.pathname,state:ksSnapshot()}))
+ }catch{}
+ location.assign(dest);
+};
+</script><main>
 <header><svg class="emblem" aria-hidden="true" viewBox="0 0 100 100"><path d="M50 4 89 18 84 63 50 95 16 63 11 18Z" fill="#162f43" stroke="#eab661" stroke-width="3"/><path d="M50 11 82 23 77 60 50 85 23 60 18 23Z" fill="#225566" stroke="#efd39f"/><path d="M26 32 39 41 50 24 61 41 74 32 66 56 34 56Z M34 61H66L50 76Z" fill="#ffce6c"/><path d="M31 38 40 45 50 30 50 52 36 52Z" fill="#fff0ac"/></svg><small>KINGSHOT　 /　研究計画</small><h1>黄金研究シミュレーター</h1>
 <nav><a href="#planner">ツリー</a><a href="#research">一覧</a><a href="#week">週の消費</a><a href="#goal">施設と合計</a><a href="#guide">早見表</a></nav></header>
 <section id="planner"><div id="treeUI">
@@ -398,7 +435,7 @@ const tree=(()=>{
   tip.hidden=false;
   const r=b.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
   tip.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+(r.width-w)/2))+'px';
-  tip.style.top=(r.top>=h+14?r.top-h-7:Math.min(innerHeight-h-8,r.bottom+7))+'px';
+  tip.style.top=(r.top>=h+68?r.top-h-7:Math.min(innerHeight-h-8,r.bottom+7))+'px';
  }
  document.addEventListener('keydown',e=>{if(e.key==='Escape')hideTip()});
  document.addEventListener('pointerdown',hideTip);
@@ -503,4 +540,35 @@ const tree=(()=>{
  return {refresh,choose,change}
 })();
 
-globalThis.activeTree=tree;</script></html>
+globalThis.activeTree=tree;
+const ksFields=['paid','search','group','chosen','pickTab','branch','findTech','tech','endLv','startLv'];
+const ksExtra=()=>[...days,...document.querySelectorAll('#build select')];
+window.ksSnapshot=()=>({
+ current,steps,tab,page,selected:+jumpValue(),level:el('treeLevel').value,scroll:el('treeScroll').scrollTop,
+ funds:funds.map(f=>f.value),deps:el('deps').checked,extra:ksExtra().map(e=>e.value),
+ fields:ksFields.map(k=>el(k).type==='checkbox'?el(k).checked:el(k).value)
+});
+function jumpValue(){return el('treeSelect').value}
+(()=>{
+ let x;
+ try{x=JSON.parse(sessionStorage.getItem('ks-transfer-v1'));sessionStorage.removeItem('ks-transfer-v1')}catch{}
+ if(!x||x.url!==location.pathname)return;
+ const t=x.state;
+ if(t.current.length!==D.length||!D[t.selected])return;
+ current=t.current;steps=t.steps;tab=t.tab;page=t.page;syncTargets();
+ funds.forEach((f,i)=>f.value=t.funds[i]);el('deps').checked=t.deps;
+ el('mirror').value=el('stock').value;
+ ksExtra().forEach((f,i)=>f.value=t.extra[i]);
+ ksFields.forEach((k,i)=>{
+  const f=el(k);
+  if(f.type==='checkbox')f.checked=t.fields[i];else f.value=t.fields[i];
+  if(k==='findTech')pickList();
+  if(k==='tech')f.onchange();
+ });
+ draw();calc();showReq();
+ const d=D[t.selected];
+ tree.change(d.a,d.a?0:d.g);tree.choose(t.selected);
+ el('treeLevel').value=t.level;el('treeLevel').onchange();
+ el('treeScroll').scrollTop=t.scroll;
+})();
+</script></html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><script>window.ksLang="en"</script><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How far can you get with 100 Truegold Dust? | Kingshot · Truegold Research Simulator</title>
+<link rel="stylesheet" href="../style.css"><style>.ksBar{background:#102f39;color:#fff;display:flex;align-items:center;justify-content:center;padding:8px 12px;gap:10px;line-height:1.35;font:600 14px system-ui;direction:ltr}
+.ksBar select#ksLanguage{background:#f9f6ec;color:#10333d;width:auto;max-width:65vw;min-height:34px;font-size:15px;border:1px solid #e7bb6e;border-radius:9px;padding:4px 14px;margin:0}
+html:not([lang=ja]) body{overflow-wrap:anywhere}
+html:not([lang=ja]) :is(button,label,.treeButtons a,summary){white-space:normal;height:auto;line-height:1.35}
+html:not([lang=ja]) .nodeText{font-size:12px;line-height:1.12;max-width:100%;text-align:center;white-space:normal;overflow:visible}
+html:not([lang=ja]) #treeMap .node{height:110px}
+html:not([lang=ja]) .node .badge{width:42px;height:42px;flex-shrink:0}
+html:not([lang=ja]) .treeTitle{flex-wrap:wrap}
+html:not([lang=ja]) .treeTitle label,html:not([lang=ja]) .pathRow label{flex-wrap:wrap;max-width:110px}
+html:not([lang=ja]) #treeUI .treeButtons>*{height:auto;min-height:44px;line-height:1.25}
+html:not([lang=ja]) .treeJump button{width:auto;max-width:32%}
+html:not([lang=ja]) main :is(input,select,button){min-width:0}
+html:not([lang=ja]) .legend{font-size:11px;gap:4px;flex-wrap:wrap}
+html[dir=rtl] :is(input[type=number],.nodeLv,.treePair strong){direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] :is(.treeJump select,.pathRow,.treePanel,td,th){text-align:start}
+html[dir=rtl] #treeMap{direction:ltr}
+html[dir=rtl] #treeMap .nodeText{direction:rtl}
+@media(max-width:600px){html:not([lang=ja]) .nodeText{font-size:11px}html:not([lang=ja]) .pathRow label{max-width:74px}}
+.ksBar{position:sticky;top:0;z-index:100;background:#102f39f7;box-shadow:0 1px 4px #1234}
+html{scroll-padding-top:55px}
+html:not([lang=ja]) .nodeText{letter-spacing:normal}
+html:not([lang=ja]) #treeMap .node .badge{flex:none}
+html:not([lang=ja]) .treeCount{line-height:1.6}
+html:not([lang=ja]) .treeTitle label{max-width:none}
+html:not([lang=ja]) .treeTabs button{flex:1}
+html:not([lang=ja]) .treeJump button{padding-inline:10px}
+html:not([lang=ja]) #treeAdd{padding:9px}
+</style></head><body><div class="ksBar"><label for="ksLanguage">🌐 Language</label><select id="ksLanguage"><option value="ja" data-path="../index.html">日本語</option><option value="en" data-path="../en/index.html">English</option><option value="zh" data-path="../zh/index.html">简体中文</option><option value="ko" data-path="../ko/index.html">한국어</option><option value="tr" data-path="../tr/index.html">Türkçe</option><option value="ar" data-path="../ar/index.html">العربية</option></select></div><script>const ksPicker=document.querySelector('#ksLanguage');
+ksPicker.value=window.ksLang;
+ksPicker.onchange=()=>{
+ const dest=new URL(ksPicker.selectedOptions[0].dataset.path,location.href);
+ dest.hash=location.hash;
+ if(window.ksSnapshot)try{
+  sessionStorage.setItem('ks-transfer-v1',JSON.stringify({url:dest.pathname,state:ksSnapshot()}))
+ }catch{}
+ location.assign(dest);
+};
+</script>
+<header><div class="wrap mast"><b>♜　KINGSHOT</b><span>Truegold research notes · Guide</span></div>
+<div class="wrap cover"><div><div class="eyebrow">Truegold Research Simulator</div>
+<h1>How far can you get with <span>100</span> Truegold Dust?</h1>
+<p>Before starting advanced research, see what you can afford.</p>
+<a class="cta" href="simulator.html#planner" target="_blank" rel="noopener">Open the research tree</a></div>
+<img src="../assets/treasure.svg" alt="" width="420" height="340"></div></header>
+<main class="wrap">
+<div class="intro"><p>Where did I put that Truegold calculator?</p>
+<p>A member asked for it, and even I had to go looking! With advanced research now available, I rebuilt it so you can <b>tap a goal and see what you need along the way</b>.</p>
+<p>I open it just before spending materials. Say I have 100 Truegold Dust. Should I keep upgrading Chests of Gold or unlock Truegold Intel?</p></div>
+<nav aria-label="Jump to a topic"><a href="#order"><em>01</em>Which comes first?</a><a href="#goal"><em>02</em>How many more?</a><a href="#week"><em>03</em>Weekly refining</a></nav>
+<section id="order"><div class="eyebrow">Choose your research order</div>
+<h2>The same 100 can unlock different benefits first</h2>
+<p>Start all advanced research at level 0. We’ll compare only Truegold Dust. Getting Chests of Gold to level 3 costs 54. <b>How should we spend the remaining 46?</b></p>
+<figure class="panel compare">
+<div class="label">Truegold Dust used <span>First two steps</span></div>
+<div class="option"><h3><i>A</i> Unlock Truegold Intel second</h3>
+<ol class="path"><li>Chests of Gold · Lv. 3</li><li>Truegold Intel · Lv. 1</li><li>Chests of Gold · Lv. 5</li></ol>
+<div class="bar"><span>54</span><strong>＋72</strong></div>
+<div class="readout">Total 126 <b id="gapA" class="low">26 short</b></div></div>
+<div class="option"><h3><i>B</i> Upgrade Chests of Gold second</h3>
+<ol class="path"><li>Chests of Gold · Lv. 3</li><li>Chests of Gold · Lv. 5</li><li>Truegold Intel · Lv. 1</li></ol>
+<div class="bar"><span>54</span><strong>＋46</strong></div>
+<div class="readout">Total 100 <b id="gapB">Exact fit</b></div></div>
+<div class="try"><label for="owned">Try a different balance<output id="qty">100</output></label><input id="owned" type="range" min="0" max="180" value="100" step="1"><div class="ends"><span>0</span><button id="reset">Reset to 100</button><span>180</span></div>
+<div id="both" aria-live="polite">You need 72 more to finish all three steps.</div></div>
+<figcaption>The lists show all three steps. The bars cover only the first two. This slider is independent of the calculator. To follow along, enter 100 for your Truegold Dust there.</figcaption></figure>
+<p>Route A costs another 72 because Training Speed and Training Capacity come before Truegold Intel. Levels 4 and 5 of Chests of Gold cost 23 each. With 100, route B gets you exactly to level 5.</p>
+<aside><b>Both routes cost 172 in all.</b><br>The order determines which bonuses you enjoy while gathering more materials.</aside>
+<p><b>In a hurry to unlock Truegold Intel?</b> Stop at level 1 of Chests of Gold and head straight for Truegold Intel. You’ll have 10 of your 100 left.</p><details><summary>Try routes A and B in the simulator</summary>
+<ol>
+<li>In the section for adding research in order, select advanced research. Leave all starting levels at 0. Add Chests of Gold Lv. 3, Truegold Intel Lv. 1 and Chests of Gold Lv. 5 in that order.</li>
+<li>Enable automatic prerequisites. Below the plan total, enter <b>100 Truegold Dust</b> as your balance.</li>
+<li>At <b>step 2</b>, route A shows 126 total and a shortfall of 26. Press ↓ on step 2 to swap it with step 3. Route B now shows 100 total and a shortfall of 0 at step 2.</li>
+</ol>
+<p>All three steps still cost 172, leaving a shortfall of 72. Levels 1–3 of Chests of Gold count only once.</p></details>
+</section>
+<section id="goal"><div class="eyebrow">Check the shortfall</div>
+<h2>Truegold Intel costs 18 on its own, 90 with prerequisites</h2>
+<p>Try the shortcut in the tree. It calculates from your current levels to your goal independently of the plan order. <b>Tap Truegold Intel in row 3 of advanced research</b> and set your target to level 1.</p>
+<div class="two"><figure><div class="branch"><b>Chests of Gold</b><div><b>Training Speed</b><b>Training Capacity</b></div><b>Truegold Intel</b></div><figcaption>Follow the gold lines to see the prerequisites.</figcaption></figure>
+<div class="panel sum"><h3>Truegold Dust breakdown</h3>
+<div class="meter"><span>Chests of Gold</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="meter"><span>Training Speed</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter"><span>Training Capacity</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter final"><span>Truegold Intel</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="total">All four at level 1 <b>90</b></div><small>Requires War Academy at Truegold 5 or higher. No Tempered Truegold required.</small></div></div>
+<h3 class="sub">Already have Chests of Gold at level 1?</h3>
+<p>Set the current level of Chests of Gold to 1 in the breakdown. Open the balance and basic resource shortfall panel. Enter 50 Truegold Dust, replacing 100 if you tried the previous example.</p>
+<div class="screens"><figure><figcaption>Enter your balance</figcaption><div class="sample">Truegold Dust<br><b>50</b><br>Tempered Truegold 0</div></figure><span>→</span><figure><figcaption>Check the shortfall</figcaption><div class="sample">Truegold Dust<br><b>Required 72 · Short 22</b><br>Tempered Truegold 0</div></figure></div>
+<div class="equation"><div>Total<b>90</b></div>−<div>Spent<b>18</b></div>−<div>Owned<b>50</b></div>＝<div>Short<b>22</b></div></div>
+<p>Tap to preview the cost. To combine goals, choose <b>Add to plan, then view totals</b>. Enable automatic prerequisites to count shared research only once.</p>
+<a href="simulator.html#planner" target="_blank" rel="noopener" class="cta dark">Try your own research ↗</a>
+<details><summary>Starting with basic research?</summary><p>Select basic research and switch between infantry, cavalry and archers. If you’ve completed many upgrades, enter current levels in the list first to see the remaining costs.</p><p>The simulator covers 30 basic and 92 advanced research items. Save and restore one plan in the same browser.</p></details>
+</section>
+<section id="week"><div class="eyebrow">Set your refining pace</div>
+<h2>How much Truegold will you spend this week?</h2>
+<div class="duo"><div><b>Truegold Dust</b>These are the 22 missing in the last example. Check your balance in the research panel.</div><div><b>Tempered Truegold</b>You get this from Super Refinement. You can combine building and research costs.</div></div>
+<p>Now let’s look at Tempered Truegold. Upgrading the Town Center from Truegold 5 to 6 takes 60 for that building alone. Starting the week with none, I’d compare these two schedules.</p>
+<figure class="panel pace"><h3>Target of 60 Tempered Truegold</h3>
+<div class="weekrow"><b>20 per week</b><span>14 on Monday, then 1 daily through Sunday</span></div>
+<div class="scale"><div style="width:61.111%">330 Truegold</div></div><div class="readout">Avg. 29 per week <b>About 3 weeks</b></div>
+<div class="weekrow"><b>26 per week</b><span>20 on Monday, then 1 daily through Sunday</span></div>
+<div class="scale"><div style="width:100%">540 Truegold</div></div><div class="readout">Avg. 41.9 per week <b>About 2 weeks</b></div>
+<figcaption>The bars show weekly Truegold use. Divide the amount needed by average weekly output and round up for an estimate in weeks. Each yield varies.</figcaption></figure>
+<p>Refining 26 times costs 210 more Truegold each week. To keep some for other buildings, see if 20 is enough first.</p>
+<figure class="calendar"><h3>Spread 20 attempts over the week to save 60</h3>
+<div class="days"><span>Mo<b>14</b></span><span>Tu<b>1</b></span><span>We<b>1</b></span><span>Th<b>1</b></span><span>Fr<b>1</b></span><span>Sa<b>1</b></span><span>Su<b>1</b></span></div>
+<p>All 20 on Monday cost 390 Truegold. With the first attempt half price each day, 7 × 10 + 13 × 20 comes to <b>330</b>.</p>
+<figcaption>The week begins Monday at 9 a.m. Japan time. Check the reset and first-attempt discount in game.</figcaption></figure>
+<p>In weekly spending, select 20 or 26 attempts. In the combined building totals, set the Town Center from 5 to 6. To isolate it, check that research and other buildings add zero cost.</p><p>For a time estimate, enter your balance at the start of the week. With a midweek balance, look at the shortfall. Set aside separate Truegold for direct building upgrades.</p>
+</section>
+<div class="outro"><h2>Try it before you spend</h2><p>Pick one research goal and see if you have enough. I’m bookmarking this page myself this time!</p><a class="cta" href="simulator.html" target="_blank" rel="noopener">Open the Truegold Research Simulator ↗</a></div>
+<footer><p>Unofficial Kingshot guide · Checked 21 December 2026</p>
+<p>Kingdoms unlock Truegold Lv. 8, advanced Truegold research and Truegold Lv. 10 in that order. Timing varies by kingdom progress. Some research names are shortened based on their effects.</p>
+<p>Guides disagree on Truegold Dust costs for 50 level upgrades and on prerequisite levels for three basic research branches. Check the simulator notes and in-game values. The diagrams here are simplified.</p>
+<details><summary>Sources and calculations</summary>
+<p>Official help <a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9451-when-are-truegold-advanced-research-and-truegold-lv-10-unlocked/?f=daily-login-bonus&amp;l=ru&amp;s=beginners-guide">Unlock order</a> ／ <a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9450-what-resources-are-required-for-truegold-advanced-research/?f=automation-and-op&amp;l=pt&amp;p=ios&amp;s=beginners-guide">Research materials</a></p>
+<p>KingShot Toolkit　<a href="https://ks-toolkit.com/data/research/advanced-truegold-chests-of-gold/">Chests of Gold</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-weaponry/">Training Speed</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-barracks/">Training Capacity</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-intel/">Truegold Intel</a></p>
+<p>KSInfo　<a href="https://ksinfo.net/tempered-truegold/odds">Refining costs and odds</a> ／ <a href="https://ksinfo.net/tempered-truegold/costs">Building requirements</a></p></details></footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const guideText=["Truegold Dust used", "First two steps", "Unlock Truegold Intel second", "Upgrade Chests of Gold second", "Total", "Try a different balance", "Reset to 100", "Exact fit", "# left", "# short", "You need # more to finish all three steps.", "You have enough to finish either route."];
+function render(){
+ const n=Number($('owned').value); if(guideText){
+   $('qty').textContent=n;
+   for(const [id,goal] of [['gapA',126],['gapB',100]]){
+     $(id).textContent=guideText[n===goal?7:n>goal?8:9].replace('#',Math.abs(n-goal));
+     $(id).classList.toggle('low',n<goal);
+   }
+   $('both').textContent=n<172?guideText[10].replace('#',172-n):guideText[11];
+   return;
+ }
+ $('qty').textContent=n+'個';
+ for(const [id,goal] of [['gapA',126],['gapB',100]]){
+ let delta=n-goal;$(id).textContent=delta===0?'ぴったり':delta>0?'残り '+delta+'個':-delta+'個不足';
+ $(id).classList.toggle('low',delta<0)}
+ $('both').textContent=n<172?'3ステップすべて進めるには、あと'+(172-n)+'個。':'どちらの順番でも、最後まで進める量があります。';
+}
+$('owned').oninput=render;$('reset').onclick=()=>{$('owned').value=100;render()};render()
+</script><script>
+ window.ksSnapshot=()=>({dust:document.getElementById('owned').value});
+ try{
+ const memo=JSON.parse(sessionStorage.getItem('ks-transfer-v1'));
+ if(memo?.url===location.pathname&&memo.state.dust!=null){
+ sessionStorage.removeItem('ks-transfer-v1');
+ const slider=document.getElementById('owned');slider.value=memo.state.dust;slider.dispatchEvent(new Event('input'));
+ }
+ }catch{}
+ </script>
+</body></html>
