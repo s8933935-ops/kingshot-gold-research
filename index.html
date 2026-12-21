@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>黄金微粒子100個、どこまで進める？｜キングショット 黄金研究シミュレーターの使い方</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap mast"><b>♜　KINGSHOT</b><span>黄金研究ノート　／　使い方編</span></div>
+<div class="wrap cover"><div><div class="eyebrow">黄金研究シミュレーター</div>
+<h1>黄金微粒子<span>100</span>個、<br>どこまで進める？</h1>
+<p>上級研究を始める前に、<br>手持ちで届くところを見てみよう。</p>
+<a class="cta" href="simulator.html#planner" target="_blank" rel="noopener">研究ツリーを開く　↗</a></div>
+<img src="assets/treasure.svg" alt="" width="420" height="340"></div></header>
+<main class="wrap">
+<div class="intro"><p>前に作った黄金計算機、どこに行ったっけ？</p>
+<p>メンバーからリクエストをもらって、私も探しました（笑）。ちょうど上級研究も増えたので、今回は<b>上げたい研究をタップすると、途中で必要な分まで分かる</b>ように作り直しました。</p>
+<p>私なら、素材を使う直前に開きます。たとえば、黄金微粒子が100個あって、黄金宝箱を先に伸ばすか、黄金情報まで進むか迷ったときです。</p></div>
+<nav aria-label="使いたい場面から読む"><a href="#order"><em>01</em>順番で迷ったら</a><a href="#goal"><em>02</em>あと何個いる？</a><a href="#week"><em>03</em>今週の精製回数</a></nav>
+<section id="order"><div class="eyebrow">01　／　進める順番を決める</div>
+<h2>同じ100個でも、<br class="phone">先に取れる研究が変わる</h2>
+<p>上級研究はすべてLv.0から始め、ここでは黄金微粒子だけを比べます。まず黄金宝箱をLv.3まで上げると、黄金微粒子を54個使います。<b>残り46個の使い道</b>を比べてみましょう。</p>
+<figure class="panel compare">
+<div class="label">黄金微粒子の消費量 <span>最初の2ステップ</span></div>
+<div class="option"><h3><i>A</i> 2件目に黄金情報を開ける</h3>
+<img src="assets/route.png" alt="黄金宝箱Lv.3、黄金情報Lv.1、黄金宝箱Lv.5の順番">
+<div class="bar"><span>54</span><strong>＋72</strong></div>
+<div class="readout">累計 126個 <b id="gapA">26個不足</b></div></div>
+<div class="option"><h3><i>B</i> 2件目に黄金宝箱を伸ばす</h3>
+<img src="assets/swap.png" alt="黄金宝箱Lv.3、黄金宝箱Lv.5、黄金情報Lv.1の順番">
+<div class="bar"><span>54</span><strong>＋46</strong></div>
+<div class="readout">累計 100個 <b id="gapB">ぴったり</b></div></div>
+<div class="try"><label for="owned">手持ちを変えて試す <output id="qty">100個</output></label><input id="owned" type="range" min="0" max="180" value="100" step="1"><div class="ends"><span>0個</span><button id="reset">100個に戻す</button><span>180個</span></div>
+<div id="both" aria-live="polite">3ステップすべて進めるには、あと72個。</div></div>
+<figcaption>画像は全3件の順番、棒は2件目までの消費量です。記事のスライダーと計算機の手持ちは連動しません。この例を試すときは、計算機の「手持ちの黄金微粒子」に100を入力してください。</figcaption></figure>
+<p>Aで追加の72個がかかるのは、黄金情報の手前で訓練速度と訓練容量も上げるからです。一方、黄金宝箱のLv.4と5は各23個。手持ちが100個なら、Bの順番でちょうどLv.5に届きます。</p>
+<aside><b>最後まで進めると、どちらも172個。</b><br>変わるのは、次の素材が集まるまでに、どの効果を先に受けられるかです。</aside>
+<p><b>黄金情報だけを急ぐなら、もうひとつ手があります。</b> 黄金宝箱はLv.1で止めて、先に黄金情報へ。これなら100個で届き、10個残ります。</p><details><summary>シミュレーターでAとBを再現する手順</summary>
+<ol>
+<li>「研究を進める順に追加」で上級研究を選び、「開始前の現在Lv」はすべて0のまま、黄金宝箱Lv.3 → 黄金情報Lv.1 → 黄金宝箱Lv.5を順に追加します。</li>
+<li>「前提研究を自動で含める」をオンにして、計画の合計欄の下にある<b>「手持ちの黄金微粒子」に100</b>と入力します。</li>
+<li>研究計画の<b>2件目</b>で、Aの累計126個・不足26個を確認。2件目の「↓」を押して3件目と入れ替えると、Bの2件目は累計100個・不足0個になります。</li>
+</ol>
+<p>3件すべてを含む合計欄は、どちらも172個・不足72個です。黄金宝箱のLv.1〜3は一度だけ数えます。</p></details>
+</section>
+<section id="goal"><div class="eyebrow">02　／　目標までの不足を調べる</div>
+<h2>黄金情報だけなら18個。<br class="phone">前提を含めると90個</h2>
+<p>この近道をツリーで確認してみましょう。ツリーは計画の順番とは別に、入力した現在Lvから目標までを試算します。<b>「上級研究」から3段目の黄金情報をタップ</b>して、目標をLv.1にしてみてください。</p>
+<div class="two"><figure><img src="assets/tree.png" alt="黄金宝箱から訓練速度と訓練容量に枝分かれし、黄金情報に合流する研究ツリー"><figcaption>金色の線をたどると前提研究が分かります。</figcaption></figure>
+<div class="panel sum"><h3>黄金微粒子の内訳</h3>
+<div class="meter"><span>黄金宝箱</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="meter"><span>訓練速度</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter"><span>訓練容量</span><u style="--n:100%"></u><b>27</b></div>
+<div class="meter final"><span>黄金情報</span><u style="--n:66.67%"></u><b>18</b></div>
+<div class="total">全4件をLv.1へ <b>90個</b></div><small>戦争学院は黄金5以上。精製黄金の消費は0個です。</small></div></div>
+<h3 class="sub">黄金宝箱がすでにLv.1なら？</h3>
+<p>内訳の「入力Lv」で黄金宝箱を1にし、「手持ち・通常資源の不足」を開きます。「黄金微粒子」に50と入力します。前の例で100を入れていたら、50に変更してください。</p>
+<div class="screens"><figure><figcaption>① 手持ちを入力</figcaption><img src="assets/funds.png" alt="黄金微粒子50、精製黄金0の入力例"></figure><span>→</span><figure><figcaption>② 不足を確認</figcaption><img src="assets/cost.png" alt="黄金微粒子は72個必要で22個不足。精製黄金は0個"></figure></div>
+<div class="equation"><div>全部で<b>90</b></div>−<div>取得済み<b>18</b></div>−<div>手持ち<b>50</b></div>＝<div>あと<b>22個</b></div></div>
+<p>タップだけなら試算できます。複数の目標を一緒に進めるときは、<b>「計画に追加」→「合計を見る」</b>へ。前提の自動加算をオンにしておけば、共通の研究は一度だけ数えます。</p>
+<a href="simulator.html#planner" target="_blank" rel="noopener" class="cta dark">自分の研究で試してみる　↗</a>
+<details><summary>基礎研究から進めている方へ</summary><p>「基礎研究」を選んで、歩兵・騎兵・弓兵を切り替えます。すでに進めた項目が多ければ、先に「一覧」で現在Lvを入力すると、途中からの費用が分かります。</p><p>シミュレーターは基礎30件、上級92件に対応。「研究計画の保存・復元」で同じブラウザに計画を1件保存できます。</p></details>
+</section>
+<section id="week"><div class="eyebrow">03　／　精製のペースを決める</div>
+<h2>今週、黄金をいくつ使う？</h2>
+<div class="duo"><div><b>黄金微粒子</b>前の例で足りなかった22個はこちら。研究の手持ち欄で確認します。</div><div><b>精製黄金</b>スーパー精製で得る素材。施設と研究の両方で使う分を合算できます。</div></div>
+<p>ここからは精製黄金の話です。たとえば役場を黄金5から6に上げるとき、役場だけで精製黄金が60個必要です。週初めの手持ちがゼロなら、私は次の2通りを比べます。</p>
+<figure class="panel pace"><h3>精製黄金60個を目指す場合</h3>
+<div class="weekrow"><b>週20回</b><span>月14回 ＋ 火〜日 各1回</span></div>
+<div class="scale"><div style="width:61.111%">黄金 330個</div></div><div class="readout">平均 29個／週 <b>約3週</b></div>
+<div class="weekrow"><b>週26回</b><span>月20回 ＋ 火〜日 各1回</span></div>
+<div class="scale"><div style="width:100%">黄金 540個</div></div><div class="readout">平均 41.9個／週 <b>約2週</b></div>
+<figcaption>棒の長さは週に使う黄金の数。週数は必要数を週平均で割り、端数を切り上げた目安です。実際の獲得数は毎回変わります。</figcaption></figure>
+<p>週26回なら、1週間に使う黄金は210個増えます。ほかの施設にも黄金を残したいなら、まずは週20回で足りるか見てみてください。</p>
+<figure class="calendar"><h3>同じ20回でも、分けると60個節約</h3>
+<div class="days"><span>月<b>14</b></span><span>火<b>1</b></span><span>水<b>1</b></span><span>木<b>1</b></span><span>金<b>1</b></span><span>土<b>1</b></span><span>日<b>1</b></span></div>
+<p>月曜にまとめると黄金390個。7日間の初回半額を使えば、10個×7回＋20個×13回で<b>330個</b>です。</p>
+<figcaption>週の開始は日本時間の月曜午前9時。ゲーム内の更新と初回半額の表示を確認してください。</figcaption></figure>
+<p>計算機の「週の消費」で週20回か週26回を選び、「施設と合計」で役場の現在を5、目標を6にします。役場だけで比べる場合は、研究計画と他の施設の追加費用がゼロか確認してください。</p><p>週数を見るときは、週初めの手持ちを入力します。週途中の残高を入れる場合は「あと何個」を見てください。施設の強化に直接使う黄金は、精製用とは別に確保しておきましょう。</p>
+</section>
+<div class="outro"><h2>素材を使う前に、まず1回。</h2><p>気になる研究をひとつ選んで、手持ちで届くか試してみてください。今度は私も、ここをブックマークしておきます（笑）。</p><a class="cta" href="simulator.html" target="_blank" rel="noopener">黄金研究シミュレーターを開く　↗</a></div>
+<footer><p>キングショット 非公式ガイド　｜　2026年12月21日確認</p>
+<p>王国の解放順は黄金Lv.8 → 黄金上級研究 → 黄金Lv.10。時期は王国の進行によって異なります。一部の研究名は効果をもとにした略称です。</p>
+<p>黄金微粒子の費用は50段階、基礎の前提Lvは3系統で攻略資料に差があります。該当箇所は計算機の注記とゲーム内表示を確認してください。この記事の図は独自記号版の画面です。</p>
+<details><summary>参照した資料と計算の根拠</summary>
+<p>公式ヘルプ　<a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9451-when-are-truegold-advanced-research-and-truegold-lv-10-unlocked/?f=daily-login-bonus&amp;l=ru&amp;s=beginners-guide">解放の順序</a> ／ <a href="https://centurygames.helpshift.com/hc/ja/140-kingshot/faq/9450-what-resources-are-required-for-truegold-advanced-research/?f=automation-and-op&amp;l=pt&amp;p=ios&amp;s=beginners-guide">研究素材</a></p>
+<p>KingShot Toolkit　<a href="https://ks-toolkit.com/data/research/advanced-truegold-chests-of-gold/">黄金宝箱</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-weaponry/">訓練速度</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-barracks/">訓練容量</a> ／ <a href="https://ks-toolkit.com/data/research/advanced-truegold-truegold-intel/">黄金情報</a></p>
+<p>KSInfo　<a href="https://ksinfo.net/tempered-truegold/odds">精製の価格・確率</a> ／ <a href="https://ksinfo.net/tempered-truegold/costs">施設の必要数</a></p></details></footer></main>
+<script>
+const $=id=>document.getElementById(id);
+function render(){
+ const n=Number($('owned').value);
+ $('qty').textContent=n+'個';
+ for(const [id,goal] of [['gapA',126],['gapB',100]]){
+ let delta=n-goal;$(id).textContent=delta===0?'ぴったり':delta>0?'残り '+delta+'個':-delta+'個不足';
+ $(id).classList.toggle('low',delta<0)}
+ $('both').textContent=n<172?'3ステップすべて進めるには、あと'+(172-n)+'個。':'どちらの順番でも、最後まで進める量があります。';
+}
+$('owned').oninput=render;$('reset').onclick=()=>{$('owned').value=100;render()};render()
+</script></body></html>
